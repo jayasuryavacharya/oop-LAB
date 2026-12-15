@@ -1,1 +1,2 @@
-# oop-LAB
+# oopLab
+A college lab repository
